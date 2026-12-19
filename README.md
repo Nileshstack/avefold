@@ -2,6 +2,8 @@
 
 A responsive, single-page developer profile built in one self-contained HTML file. It introduces Nilesh, highlights technical skills and featured projects, and provides contact links.
 
+## Website deployed using GitHub Pages.
+
 ## Features
 
 - Responsive two-column desktop layout and stacked mobile layout
@@ -40,3 +42,5 @@ The button first tries the browser's Clipboard API. If it is unavailable or fail
 Checks during development included headless Microsoft Edge layout checks at desktop, tablet and mobile widths, including 1366×768, 1920×1080 and 375px. Desktop layouts fit within the tested viewport heights and mobile layouts stack without horizontal overflow.
 
 The work also included checking color contrast, testing the theme shortcut and its input-field exclusion, checking the toggle's ARIA state, and checking reduced-motion styles in Edge. Fixes included early theme initialization to prevent a flash, clipboard fallback and error feedback, responsive wrapping, and keyboard-only focus outlines. Clipboard success and storage persistence were reviewed in code, with browser behavior depending on the environment.
+
+
